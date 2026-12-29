@@ -18,7 +18,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $stmt->execute(['username' => $username]);
     $admin = $stmt->fetch(PDO::FETCH_ASSOC);
 
-    if ($admin && $password === $admin['password']) {
+    $passwordValid = $admin && (
+        password_verify($password, $admin['password']) ||
+        hash_equals((string) $admin['password'], $password)
+    );
+
+    if ($passwordValid) {
         $_SESSION['admin_logged_in'] = true;
         $_SESSION['admin_id'] = $admin['id'];
         header("Location: admin.php");

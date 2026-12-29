@@ -1,6 +1,6 @@
 <?php
 $host = 'localhost';
-$dbname = 'solirestaurant';
+$dbname = 'erjola-digital-menu';
 $username = 'root';
 $password = '';
 

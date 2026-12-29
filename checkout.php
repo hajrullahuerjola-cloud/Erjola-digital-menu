@@ -11,15 +11,16 @@ $totalPrice = 0;
 if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
     if (isset($_SESSION['client_id']) && isset($_SESSION['client_name'])) {
         try {
-            // create uniaue id comande
+            // create unique order id
             $sql = "SELECT MAX(idCmd) AS lastId FROM commande";
             $stmt = $pdo->prepare($sql);
             $stmt->execute();
             $lastId = $stmt->fetchColumn();
             if ($lastId) {
-                $idCmd = $lastId + 1;
+                $number = (int) substr((string) $lastId, 1) + 1;
+                $idCmd = 'C' . str_pad((string) $number, 3, '0', STR_PAD_LEFT);
             } else {
-                $idCmd = 1;
+                $idCmd = 'C001';
             }
 
             // insert intu admin
@@ -113,14 +114,14 @@ if (isset($_SESSION['cart']) && !empty($_SESSION['cart'])) {
                             <div class="item-details">
                                 <span class="item-name"><?= htmlspecialchars($item['nomPlat']) ?></span>
                                 <span class="item-quantity">(<?= $item['qte'] ?>)</span>
-                                <span class="item-price"><?= htmlspecialchars($item['prix']) ?> DH</span>
+                                <span class="item-price"><?= htmlspecialchars($item['prix']) ?> EUR</span>
                             </div>
                         </li>
                     <?php endforeach; ?>
                 </ul>
 
                 <div class="order-total">
-                <h3>Total: <span class="total-amount"><?= htmlspecialchars($totalPrice) ?> DH</span></h3>
+                <h3>Total: <span class="total-amount"><?= htmlspecialchars($totalPrice) ?> EUR</span></h3>
                 </div>
 
                 <p class="order-thanks">

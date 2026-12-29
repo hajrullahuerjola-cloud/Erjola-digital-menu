@@ -92,7 +92,8 @@ if (isset($_POST['updateStatus'])) {
         <h2>Admin</h2>
         <nav>
             <a href="admin.php">Home Page</a>
-            <a href="client-admin.php">Clients</a>
+            <a href="client-admin.php">Përdoruesit</a>
+            <a href="menu-admin.php">Menuja</a>
             <a href="logout-admin.php">Sign Out</a>
         </nav>
     </div>
