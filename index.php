@@ -126,7 +126,7 @@ if (isset($_GET['add_to_order'])) {
             <div class="box-container">
                 <?php foreach ($cuisinePlats as $plat): ?>
                     <div class="box">
-                        <span class="price"><?= htmlspecialchars($plat['prix']) ?> DH</span>
+                        <span class="price"><?= htmlspecialchars($plat['prix']) ?> EUR</span>
                         <img src="<?= htmlspecialchars($plat['image']) ?>" alt="<?= htmlspecialchars($plat['nomPlat']) ?>">
                         <h3><?= htmlspecialchars($plat['nomPlat']) ?></h3>
                         <div class="stars">

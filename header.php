@@ -26,7 +26,7 @@ $totalPrice = 0;
                                 <img src="<?= htmlspecialchars($item['image']) ?>" alt="<?= htmlspecialchars($item['name']) ?>">
                                 <div class="order-details">
                                     <h4><?= htmlspecialchars($item['name']) ?></h4>
-                                    <p><?= htmlspecialchars($item['price']) ?> DH</p>
+                                    <p><?= htmlspecialchars($item['price']) ?> EUR</p>
                                 </div>
                                 <div class="order-controls">
                                     <a href="order.php?update=decrease&id=<?= $item['id'] ?>">-</a>
@@ -35,11 +35,11 @@ $totalPrice = 0;
                                 </div>
                                 <a href="order.php?remove=<?= $item['id'] ?>" class="delete-item">X</a>
                             </li>
-                            <p>Subtotal: <span class="subtotal"><?= $subtotal ?></span> DH</p>
+                            <p>Subtotal: <span class="subtotal"><?= $subtotal ?></span> EUR</p>
                         <?php endforeach; ?>
                     </ul>
                     <div class="cart-total">
-                        <h3>Total: <span id="grand-total"><?= $totalPrice ?></span> DH</h3>
+                        <h3>Total: <span id="grand-total"><?= $totalPrice ?></span> EUR</h3>
                     </div>
                     <a href="checkout.php" class="checkout-btn">Proceed to Checkout</a>
                 <?php endif; ?>
