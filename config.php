@@ -1,8 +1,8 @@
 <?php
-$host = getenv('DB_HOST') ?: 'localhost';
-$dbname = getenv('DB_NAME') ?: 'erjola-digital-menu';
-$username = getenv('DB_USER') ?: (getenv('DB_USERNAME') ?: 'root');
-$password = getenv('DB_PASSWORD') ?: '';
+$host = getenv('DB_HOST') ?: 'fdb1030.awardspace.net';
+$dbname = getenv('DB_NAME') ?: '4801997_erjola';
+$username = getenv('DB_USER') ?: (getenv('DB_USERNAME') ?: '4801997_erjola');
+$password = getenv('DB_PASSWORD') ?: 'Eureka@2026';
 $port = getenv('DB_PORT') ?: '3306';
 
 try {
