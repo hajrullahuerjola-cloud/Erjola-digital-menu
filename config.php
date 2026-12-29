@@ -1,7 +1,7 @@
 <?php
 $host = getenv('DB_HOST') ?: 'localhost';
 $dbname = getenv('DB_NAME') ?: 'erjola-digital-menu';
-$username = getenv('DB_USER') ?: 'root';
+$username = getenv('DB_USER') ?: (getenv('DB_USERNAME') ?: 'root');
 $password = getenv('DB_PASSWORD') ?: '';
 $port = getenv('DB_PORT') ?: '3306';
 
