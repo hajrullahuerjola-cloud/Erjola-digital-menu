@@ -684,3 +684,254 @@ header .logo i {
 .loader-container.fade-out {
     top: -120%;
 }
+
+/* Modern responsive layout */
+@media (max-width: 991px) {
+    html {
+        font-size: 58%;
+    }
+
+    section {
+        padding: 2rem 3%;
+    }
+
+    header {
+        padding: 1.2rem 3%;
+    }
+
+    .home {
+        min-height: 78vh;
+    }
+
+    .Plats .box-container .box {
+        flex: 1 1 calc(50% - 1.7rem);
+        max-width: none;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 55%;
+        scroll-padding-top: 8rem;
+    }
+
+    header {
+        min-height: 7.2rem;
+        padding: 1rem 1.6rem;
+    }
+
+    header .logo {
+        max-width: 17rem;
+        font-size: 2rem;
+        line-height: 1.1;
+    }
+
+    .navbar {
+        gap: .8rem;
+    }
+
+    .card-shopping {
+        margin-right: .2rem;
+    }
+
+    .card-shopping img {
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .client-name,
+    .profile-btn i {
+        display: none;
+    }
+
+    .profile-btn {
+        padding: .4rem;
+    }
+
+    .profile-img {
+        width: 3.6rem;
+        height: 3.6rem;
+        margin-right: 0;
+    }
+
+    .cart-dropdown {
+        position: fixed;
+        top: 7.8rem;
+        left: 1.2rem;
+        right: 1.2rem;
+        width: auto;
+        max-height: calc(100vh - 9.5rem);
+    }
+
+    .dropdown-menu {
+        position: fixed;
+        top: 7.8rem;
+        right: 1.2rem;
+    }
+
+    .home {
+        min-height: auto;
+        padding-top: 12rem;
+        padding-bottom: 5rem;
+        text-align: center;
+        background-position: 62% center;
+    }
+
+    .home .content {
+        flex-basis: 100%;
+        padding-top: 1rem;
+        background: rgba(255, 255, 255, .82);
+        border-radius: 1.2rem;
+        padding: 2.5rem 1.5rem;
+        backdrop-filter: blur(6px);
+    }
+
+    .home .content h3 {
+        font-size: 4rem;
+    }
+
+    .home .content p {
+        font-size: 1.6rem;
+    }
+
+    .home .image {
+        display: none;
+    }
+
+    .heading {
+        font-size: 3rem;
+    }
+
+    .form-filter {
+        margin: 1.5rem 0 2.5rem;
+        padding: 1.5rem;
+        background: #fff;
+        border-radius: 1rem;
+        box-shadow: 0 .4rem 1.2rem rgba(0, 0, 0, .06);
+    }
+
+    .form-select {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .form-select select,
+    .button-filter {
+        width: 100%;
+        margin: 0;
+        min-height: 4.6rem;
+    }
+
+    .button-filter {
+        grid-column: 1 / -1;
+    }
+
+    .cuisine-heading {
+        font-size: 2.2rem;
+    }
+
+    .Plats .box-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .Plats .box-container .box {
+        padding: 1.2rem;
+        min-width: 0;
+    }
+
+    .Plats .box-container .box img {
+        height: 17rem;
+    }
+
+    .Plats .box-container .box .price {
+        top: 1.8rem;
+        left: 1.8rem;
+        font-size: 1.5rem;
+    }
+
+    .Plats .box-container .box h3 {
+        min-height: 4.8rem;
+        font-size: 1.9rem;
+    }
+
+    .Plats .box-container .box .stars p {
+        font-size: 1.4rem;
+    }
+
+    .Plats .box-container .box .btn {
+        width: 100%;
+        padding: .8rem 1rem;
+        font-size: 1.5rem;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 2.5rem;
+        padding: 0 2rem;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .footer {
+        padding: 3rem 0;
+    }
+}
+
+@media (max-width: 450px) {
+    header .logo i {
+        display: none;
+    }
+
+    header .logo {
+        max-width: 12rem;
+        font-size: 1.8rem;
+    }
+
+    .btn0 {
+        padding: .8rem 1rem;
+        font-size: 1.3rem;
+    }
+
+    .Plats .box-container {
+        grid-template-columns: 1fr;
+    }
+
+    .Plats .box-container .box {
+        max-width: 36rem;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .Plats .box-container .box img {
+        height: 22rem;
+    }
+
+    .form-select {
+        grid-template-columns: 1fr;
+    }
+
+    .button-filter {
+        grid-column: auto;
+    }
+
+    .cart-dropdown li {
+        padding: 1rem;
+    }
+
+    .cart-dropdown li img {
+        width: 5rem;
+        height: 5rem;
+        margin-right: 1rem;
+    }
+
+    .cart-dropdown .order-controls {
+        margin-right: .5rem;
+    }
+}

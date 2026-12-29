@@ -92,3 +92,24 @@ button:hover {
 .login-link a:hover {
     text-decoration: underline;
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 1.2rem;
+    }
+
+    .signup-container {
+        padding: 2.4rem 1.6rem;
+        border-radius: 1.2rem;
+    }
+
+    .form-heading {
+        font-size: 2.2rem;
+    }
+
+    input,
+    button {
+        min-height: 4.8rem;
+        font-size: 1.5rem;
+    }
+}

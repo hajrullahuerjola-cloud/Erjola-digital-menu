@@ -296,6 +296,153 @@ table tr:hover {
     border-radius: 6px;
 }
 
+@media (max-width: 991px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+    }
+
+    .card {
+        min-width: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        display: block;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .sidebar {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        height: auto;
+        padding: 1rem;
+        z-index: 1000;
+    }
+
+    .sidebar h2 {
+        margin-bottom: .8rem;
+        font-size: 1.8rem;
+    }
+
+    .sidebar nav {
+        display: flex;
+        gap: .5rem;
+        overflow-x: auto;
+        padding-bottom: .2rem;
+    }
+
+    .sidebar nav a {
+        flex: 0 0 auto;
+        margin: 0;
+        padding: .8rem 1.2rem;
+        white-space: nowrap;
+        font-size: 1.4rem;
+    }
+
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 1.2rem;
+        overflow-x: hidden;
+    }
+
+    .main-content header {
+        border-radius: .8rem;
+    }
+
+    .main-content h1 {
+        font-size: 2.4rem;
+        margin-top: 0;
+    }
+
+    .main-content h2 {
+        font-size: 2.1rem;
+        margin: 2rem 0 1rem;
+    }
+
+    .stats-cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .card {
+        min-width: 0;
+        padding: 1.4rem 1rem;
+    }
+
+    .card h3 {
+        font-size: 1.5rem;
+    }
+
+    .card p {
+        font-size: 2.2rem;
+    }
+
+    .admin-form {
+        grid-template-columns: 1fr;
+        padding: 1.2rem;
+    }
+
+    .admin-form .btn {
+        width: 100%;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        border-radius: .6rem;
+    }
+
+    th,
+    td {
+        min-width: 110px;
+        padding: 1rem;
+        font-size: 1.3rem;
+    }
+
+    th:first-child,
+    td:first-child {
+        min-width: 55px;
+    }
+
+    td button,
+    td select {
+        float: none;
+    }
+
+    .action-button {
+        min-height: 3.6rem;
+    }
+
+    .product-thumb {
+        width: 55px;
+        height: 55px;
+    }
+}
+
+@media (max-width: 450px) {
+    .stats-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 1rem;
+    }
+
+    .sidebar nav a {
+        font-size: 1.3rem;
+    }
+}
+
 /* Footer */
 .footer {
     background-color: #f8f9fa;

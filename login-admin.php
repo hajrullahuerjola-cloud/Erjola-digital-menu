@@ -129,6 +129,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             margin-top: 1rem;
             font-size: 1.4rem;
         }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 1.2rem;
+            }
+
+            .login-box {
+                padding: 2.4rem 1.6rem;
+                border-radius: 1.2rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+
+            input,
+            button {
+                min-height: 4.8rem;
+                font-size: 1.5rem;
+            }
+        }
     </style>
 </head>
 
