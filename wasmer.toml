@@ -1,0 +1,20 @@
+[package]
+name = "hajrullahuerjola/erjola-digital-menu"
+version = "0.1.0"
+description = "Erjola digital restaurant menu"
+private = true
+entrypoint = "run"
+
+[dependencies]
+"php/php" = "8.3"
+
+[fs]
+"/app" = "."
+
+[[command]]
+name = "run"
+module = "php/php:php"
+runner = "wasi"
+
+[command.annotations.wasi]
+main-args = ["-t", "/app", "-S", "localhost:8080"]
